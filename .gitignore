@@ -1,0 +1,22 @@
+# Môi trường ảo Python & file biên dịch tạm
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Biến môi trường & API Keys (tuyệt đối không đẩy lên Git)
+.env
+
+# Dữ liệu sinh ra từ pipeline & kho chỉ mục nặng (có thể tái tạo từ raw/)
+data/processed/*
+data/stores/*
+!data/processed/.gitkeep
+!data/stores/.gitkeep
+
+# Nếu bạn muốn bỏ qua cả dữ liệu gốc (chuẩn CCDS mặc định), hãy bỏ dấu # ở dòng dưới:
+data/raw/*
+!data/raw/.gitkeep

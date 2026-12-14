@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag_job_data"
+version = "0.1.0"
+description = "Hệ thống RAG tư vấn việc làm và phân tích kỹ năng từ dữ liệu tuyển dụng"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

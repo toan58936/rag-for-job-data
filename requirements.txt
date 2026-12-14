@@ -1,0 +1,19 @@
+# Dữ liệu bảng & kho thống kê (UC3)
+pandas>=2.2.0
+pyarrow>=15.0.0
+duckdb>=1.0.0
+
+# Truy xuất thông tin & Vector Store (UC1 & UC2)
+rank-bm25>=0.2.2
+qdrant-client>=1.9.0
+
+# LLM, Structured Output & Cấu hình
+openai>=1.30.0
+google-genai>=1.0.0
+pydantic>=2.7.0
+python-dotenv>=1.0.1
+
+# Môi trường thực nghiệm & giao diện thử nghiệm
+jupyter>=1.0.0
+ipykernel>=6.29.0
+streamlit>=1.35.0
