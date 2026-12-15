@@ -1,12 +1,12 @@
 import os
 from pathlib import Path
-from dotenv import load_dotenv, find_dotenv
-
-# Tự động tìm và nạp biến từ file .env ở thư mục gốc dự án
-load_dotenv(find_dotenv())
+from dotenv import load_dotenv
 
 # Thư mục gốc dự án (E:\rag-job-data)
 ROOT_DIR = Path(__file__).resolve().parent.parent
+
+# Nạp .env ở gốc dự án; override=True để giá trị trong .env luôn thắng biến môi trường cũ
+load_dotenv(ROOT_DIR / ".env", override=True)
 
 # Các tầng dữ liệu theo chuẩn DAG
 DATA_DIR = ROOT_DIR / "data"
